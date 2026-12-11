@@ -22,5 +22,11 @@
     "url": "https://puzzle-trainer.duckdns.org",
     "description": "Trainers for specific parts of solving WCA puzzles.",
     "icon": "🧩"
+  },
+  {
+    "name": "Commute Helper",
+    "url": "https://commute.tds-hub.duckdns.org",
+    "description": "Next trains and Tube line status for my commute (sign-in required).",
+    "icon": "🚆"
   }
 ]
